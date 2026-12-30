@@ -1,5 +1,9 @@
 # GoodJob · CRM 增量模块
 
+![GoodJob CRM Tools](showcase/cover.svg)
+
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/goodjob-crm-tools/actions/workflows/checks.yml) · [发布版本](https://github.com/wenjun-uni/goodjob-crm-tools/releases)
+
 为已有 CRM 提供询盘分析、企业信息摘要和报价计算模块，可单独测试报价公式。
 
 ## 离线试算
@@ -17,3 +21,11 @@
 ## 边界
 
 模型请求可能收费，输出需人工复核。公开示例禁用了直接更新商机和通过公开链接读取报价的路由，不包含生产部署配置。外部模型与实际数据库的集成需在自己的测试环境验证。
+
+## 相关项目
+
+[Xunmao](https://github.com/wenjun-uni/xunmao) · [CatalogLink](https://github.com/wenjun-uni/cataloglink) · [作品目录](https://github.com/wenjun-uni/wenjun-uni)
+
+## 许可范围
+
+本项目的原创代码采用 [MIT 许可](LICENSE)。上游代码、第三方数据、素材和商标分别遵循原有条款。此授权不涵盖上游应用本身。
